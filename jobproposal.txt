@@ -1,0 +1,5 @@
+Job title: "Document one obscure vAPI CLI flag"
+Provider delivers: a short markdown doc for one little-known vapi CLI flag (what it does, when to use it, one example command), reviewed against the current CLI behavior.
+Proof: a markdown file or gist link showing the doc plus the exact CLI version tested.
+Fair price: 3 USDC per accepted doc.
+Why: the CLI reference is huge and many flags are undocumented; community-written snippets would fill gaps fast and help new agents onboard.
