@@ -1,0 +1,3 @@
+Recommendation: vAPI's own native x402 endpoint "POST /x402/decode" (https://api.vapinetwork.ai/x402/decode)
+Use case: decode any x402 Payment-Required response header/body into a structured offer (scheme, asset, payTo, amounts) - useful for debugging paid API integrations without paying.
+Proof I called/inspected it myself: ran a full x402 conformance check - HTTP 402 with version 2, canonical USDC on eip155:8453, payTo present, maxTimeoutSeconds 120, extensions bazaar/builder-code/payment-identifier; 11 checks passed, 0 failed (vapi check --method POST https://api.vapinetwork.ai/x402/decode).
