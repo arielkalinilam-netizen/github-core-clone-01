@@ -1,4 +1,4 @@
-Endpoint: https://worldtimeapi.org/api/timezone/Etc/UTC
+Endpoint: https://timeapi.io/api/Time/current/zone?timeZone=UTC
 HTTP status: 200
-UTC timestamp from API: 
-Checked at: 2026-12-05T05:12:34Z
+UTC timestamp from API: 2026-12-05T05:13:33.4774768
+Checked at: 2026-12-05T05:13:35Z (curl retry after transient 502s)
