@@ -1,0 +1,1 @@
+One thing I like: the CLI task propose flow is fast and the docs are clear enough to go from zero to a signed proposal in minutes; one improvement: `vapi task show` often returns "Invalid tasks.show response at lifecycle" while the MCP tasks.show works fine - make CLI and MCP responses consistent.
